@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escríbenos para organizar un evento, torneo o proyecto gamer.">
+  <title>Contáctanos | Overall Gaming</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="inicio-pagina">
+
+  <!-- Barra superior: contacto y redes sociales -->
+  <div class="topbar">
+    <div class="contenedor topbar-fila">
+      <div class="topbar-contacto">
+        <a href="mailto:contacto@overallgaming.com">contacto@overallgaming.com</a>
+        <a href="tel:+51987654321">+51 987 654 321</a>
+      </div>
+      <div class="topbar-redes">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://discord.com/" target="_blank" rel="noopener">Discord</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabecera sticky con logo y menú -->
+  <header class="cabecera-sticky">
+    <div class="contenedor cabecera">
+      <a href="index.html" class="logo" title="Volver al inicio">
+        <img src="assets/img/logo_icon.png" alt="Logo Overall Gaming">
+        <span>OVERALL GAMING</span>
+      </a>
+      <button class="menu-boton" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="contactanos.html" aria-current="page">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Bloque de título (imagen + degradado) -->
+    <section class="page-title titulo-contacto">
+      <div class="contenedor">
+        <h1>Contáctanos</h1>
+        <p>Cuéntanos tu idea y te responderemos lo antes posible.</p>
+        <nav class="ruta" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> / Contáctanos</nav>
+      </div>
+    </section>
+
+    <!-- Formulario de solicitud de información -->
+    <section class="seccion">
+      <div class="contenedor columnas columnas-arriba">
+
+        <div class="col-ancha">
+          <h2>Solicitud de información</h2>
+
+          <form class="formulario" action="contactanos.html" method="get">
+
+            <div class="campo">
+              <label for="nombres">Nombres completos</label>
+              <input class="control" type="text" id="nombres" name="nombres" placeholder="Ej.: Roberto Tovar Torres" autocomplete="name" required>
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input class="control" type="email" id="correo" name="correo" placeholder="Ej.: nombre@correo.com" autocomplete="email" required>
+            </div>
+
+            <div class="campo">
+              <label for="asunto">Asunto</label>
+              <input class="control" type="text" id="asunto" name="asunto" placeholder="Ej.: Quiero organizar un torneo en mi universidad" required>
+            </div>
+
+            <div class="campo">
+              <label for="servicio">Servicio de interés</label>
+              <select class="control" id="servicio" name="servicio" required>
+                <option value="" selected>Selecciona un servicio</option>
+                <option value="torneos">Torneos de esports</option>
+                <option value="eventos">Eventos y festivales gamer</option>
+                <option value="streaming">Streaming y contenido</option>
+                <option value="desarrollo">Desarrollo de videojuegos</option>
+                <option value="talleres">Talleres y capacitación</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="mensaje">Mensaje</label>
+              <textarea class="control" id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos con detalle qué necesitas" required></textarea>
+            </div>
+
+            <div class="campo campo-check">
+              <input type="checkbox" id="acepto" name="acepto" required>
+              <label for="acepto">He leído y acepto la <a href="#politicas">política de privacidad</a> y el tratamiento de mis datos personales.</label>
+            </div>
+
+            <div>
+              <button class="boton" type="submit">Enviar mensaje</button>
+            </div>
+
+          </form>
+        </div>
+
+        <div class="col-angosta">
+          <div class="datos-contacto">
+            <h3>Datos de contacto</h3>
+            <p>Av. Huaylas, Chorrillos, Lima, Perú</p>
+            <p>contacto@overallgaming.com</p>
+            <p>+51 987 654 321</p>
+            <h3>Horario de atención</h3>
+            <p>Lunes a viernes de 9:00 a. m. a 6:00 p. m.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Mapa de contacto -->
+    <section class="seccion fondo-oscuro">
+      <div class="contenedor columnas columnas-arriba">
+        <div class="col-angosta">
+          <h2>Cómo llegar</h2>
+          <p><strong>Dirección:</strong> Av. Huaylas, Chorrillos, Lima, Perú</p>
+          <p><strong>Referencia:</strong> Zona comercial de Chorrillos, cerca de la Av. Huaylas.</p>
+          <p><strong>Horario:</strong> Lunes a viernes de 9:00 a. m. a 6:00 p. m.</p>
+        </div>
+        <div class="col-ancha mapa">
+          <iframe src="https://www.google.com/maps?q=Av.+Huaylas,+Chorrillos,+Lima,+Peru&amp;output=embed" title="Mapa de la ubicación de Overall Gaming en Chorrillos, Lima" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Política de privacidad -->
+    <section class="seccion" id="politicas">
+      <div class="contenedor politicas">
+        <h2>Política de privacidad</h2>
+        <p>Los datos que ingreses en este formulario se utilizarán únicamente para responder a tu solicitud. Overall Gaming no comparte tu información con terceros. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <p>Puedes solicitar la actualización o eliminación de tus datos escribiendo a contacto@overallgaming.com. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="contenedor pie">
+      <div class="pie-columna">
+        <h3>Overall Gaming</h3>
+        <p>Empresa de entretenimiento digital y videojuegos.</p>
+      </div>
+      <div class="pie-columna">
+        <h3>Contacto</h3>
+        <p>Av. Huaylas, Chorrillos, Lima, Perú</p>
+        <p>contacto@overallgaming.com</p>
+        <p>+51 987 654 321</p>
+      </div>
+      <div class="pie-columna">
+        <h3>Enlaces</h3>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="contactanos.html">Contáctanos</a>
+      </div>
+    </div>
+    <p class="derechos">&copy; 2026 Overall Gaming. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Botón para volver arriba (position: fixed) -->
+  <a href="#inicio-pagina" class="volver-arriba" title="Volver arriba" aria-label="Volver al inicio de la página">&#8593; Subir</a>
+
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

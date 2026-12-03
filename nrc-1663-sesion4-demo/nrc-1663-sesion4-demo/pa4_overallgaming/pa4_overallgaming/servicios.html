@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Torneos, eventos, streaming, desarrollo de videojuegos y talleres.">
+  <title>Servicios | Overall Gaming</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="inicio-pagina">
+
+  <!-- Barra superior: contacto y redes sociales -->
+  <div class="topbar">
+    <div class="contenedor topbar-fila">
+      <div class="topbar-contacto">
+        <a href="mailto:contacto@overallgaming.com">contacto@overallgaming.com</a>
+        <a href="tel:+51987654321">+51 987 654 321</a>
+      </div>
+      <div class="topbar-redes">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://discord.com/" target="_blank" rel="noopener">Discord</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabecera sticky con logo y menú -->
+  <header class="cabecera-sticky">
+    <div class="contenedor cabecera">
+      <a href="index.html" class="logo" title="Volver al inicio">
+        <img src="assets/img/logo_icon.png" alt="Logo Overall Gaming">
+        <span>OVERALL GAMING</span>
+      </a>
+      <button class="menu-boton" id="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="menu" id="menu-principal" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html" aria-current="page">Servicios</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="contactanos.html">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Bloque de título (imagen + degradado) -->
+    <section class="page-title titulo-servicios">
+      <div class="contenedor">
+        <h1>Servicios</h1>
+        <p>Soluciones de entretenimiento gamer para marcas, instituciones y comunidades.</p>
+        <nav class="ruta" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> / Servicios</nav>
+      </div>
+    </section>
+
+    <!-- Lista de servicios -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="centrado">Lo que hacemos por ti</h2>
+        <div class="servicios">
+          <div class="servicio">
+            <img src="assets/img/call_of_duty_warzone.jpg" alt="Torneos de esports" class="arriba">
+            <h3>Torneos de esports</h3>
+            <p>Torneos presenciales y online con reglas claras, arbitraje, transmisión y premiación. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+          <div class="servicio">
+            <img src="assets/img/fortnite.jpg" alt="Eventos y festivales gamer">
+            <h3>Eventos y festivales gamer</h3>
+            <p>Producción integral de eventos con zonas de juego, escenarios y activaciones de marca.</p>
+          </div>
+          <div class="servicio">
+            <img src="assets/img/dark_souls_remastered.jpg" alt="Streaming y contenido">
+            <h3>Streaming y contenido</h3>
+            <p>Transmisiones en vivo, edición de video y contenido para redes sociales.</p>
+          </div>
+          <div class="servicio">
+            <img src="assets/img/black_myth_wukong.jpg" alt="Desarrollo de videojuegos">
+            <h3>Desarrollo de videojuegos</h3>
+            <p>Prototipos y videojuegos a medida para empresas, desde la idea hasta la entrega.</p>
+          </div>
+          <div class="servicio">
+            <img src="assets/img/the_outlast_trials.jpg" alt="Talleres y capacitación" class="abajo">
+            <h3>Talleres y capacitación</h3>
+            <p>Talleres sobre la industria de los videojuegos, creación de contenido y trabajo en equipo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabla de tarifas -->
+    <section class="seccion fondo-oscuro">
+      <div class="contenedor">
+        <h2 class="centrado">Tarifas referenciales</h2>
+        <div class="tabla-contenedor">
+          <table class="tabla">
+            <caption>Los precios son referenciales y varían según el tamaño y las necesidades de cada proyecto.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Servicio</th>
+                <th scope="col">Modalidad</th>
+                <th scope="col">Duración</th>
+                <th scope="col">Participantes</th>
+                <th scope="col" class="precio">Desde</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Torneos de esports</th>
+                <td>Presencial u online</td>
+                <td>1 a 2 días</td>
+                <td>16 a 128 jugadores</td>
+                <td class="precio">S/ 3,500</td>
+              </tr>
+              <tr>
+                <th scope="row">Eventos y festivales gamer</th>
+                <td>Presencial</td>
+                <td>1 a 3 días</td>
+                <td>200 a 1,000 asistentes</td>
+                <td class="precio">S/ 8,000</td>
+              </tr>
+              <tr>
+                <th scope="row">Streaming y contenido</th>
+                <td>Online</td>
+                <td>Por transmisión</td>
+                <td>Audiencia abierta</td>
+                <td class="precio">S/ 1,200</td>
+              </tr>
+              <tr>
+                <th scope="row">Desarrollo de videojuegos</th>
+                <td>Por proyecto</td>
+                <td>2 a 6 meses</td>
+                <td>Equipo del cliente</td>
+                <td class="precio">S/ 12,000</td>
+              </tr>
+              <tr>
+                <th scope="row">Talleres y capacitación</th>
+                <td>Presencial u online</td>
+                <td>3 a 8 horas</td>
+                <td>10 a 40 alumnos</td>
+                <td class="precio">S/ 900</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo trabajamos -->
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="centrado">Cómo trabajamos</h2>
+        <div class="bloques">
+          <div class="bloque">
+            <span class="numero">1</span>
+            <h3>Conversamos</h3>
+            <p>Escuchamos tu idea y definimos los objetivos del evento o proyecto.</p>
+          </div>
+          <div class="bloque">
+            <span class="numero">2</span>
+            <h3>Diseñamos</h3>
+            <p>Preparamos una propuesta con cronograma, recursos y presupuesto.</p>
+          </div>
+          <div class="bloque">
+            <span class="numero">3</span>
+            <h3>Producimos</h3>
+            <p>Ejecutamos el proyecto con nuestro equipo y te entregamos los resultados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamado a la acción -->
+    <section class="alianzas">
+      <div class="contenedor">
+        <h2>¿Listo para tu próximo evento?</h2>
+        <p>Cuéntanos tu idea y te enviaremos una propuesta a tu medida.</p>
+        <a href="contactanos.html" class="boton">Solicitar información</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="contenedor pie">
+      <div class="pie-columna">
+        <h3>Overall Gaming</h3>
+        <p>Empresa de entretenimiento digital y videojuegos.</p>
+      </div>
+      <div class="pie-columna">
+        <h3>Contacto</h3>
+        <p>Av. Huaylas, Chorrillos, Lima, Perú</p>
+        <p>contacto@overallgaming.com</p>
+        <p>+51 987 654 321</p>
+      </div>
+      <div class="pie-columna">
+        <h3>Enlaces</h3>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="contactanos.html">Contáctanos</a>
+      </div>
+    </div>
+    <p class="derechos">&copy; 2026 Overall Gaming. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Botón para volver arriba (position: fixed) -->
+  <a href="#inicio-pagina" class="volver-arriba" title="Volver arriba" aria-label="Volver al inicio de la página">&#8593; Subir</a>
+
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
